@@ -1,0 +1,31 @@
+name: plant_health_app
+description: App de detección y salud de plantas con IA
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.7
+  http: ^1.2.0
+  image: ^4.0.17
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/plants/savila/
+    - assets/plants/bugambilia/
+    - assets/plants/hierbabuena/
+    - assets/plants/oregano/
+    - assets/plants/albahaca/
